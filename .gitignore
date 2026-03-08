@@ -1,0 +1,16 @@
+__pycache__
+.ipynb_checkpoints/*
+debug.log
+
+build/*
+_build
+dist/*
+*.egg-info
+data/*
+models/*
+*/.*
+MENIFEST.in
+setup.cfg
+_commit.bat
+*.jpg
+
